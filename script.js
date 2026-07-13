@@ -10,9 +10,5 @@ function addStudent() {
         document.getElementById("studentList").appendChild(li);
 
         document.getElementById("studentName").value = "";
-
-        document.getElementById("count").innerText = 
-
-        document.getElementById("studentList").children.length;
     }
 }
